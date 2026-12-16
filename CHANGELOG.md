@@ -176,6 +176,7 @@ in [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 
 ### Security
 
+- Bumped Go to 1.26.12 (both modules) and `golang.org/x/net` to v0.64.0 (with the `x/crypto`, `x/sync`, `x/sys` and `x/text` it requires) for GO-2026-7051 and GO-2026-7052 in `net/http` and x/net's HTTP/2, which govulncheck found reachable on `main` (#161).
 - Go 1.26.9 (from 1.26.6) for the standard library's `net/http`, `html/template` and related advisories that govulncheck found reachable, and `golang.org/x/net` v0.60.0.
 
 ### Changed
