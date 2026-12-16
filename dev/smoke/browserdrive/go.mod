@@ -1,6 +1,6 @@
 module github.com/go-steer/supercargo/dev/smoke/browserdrive
 
-go 1.26.9
+go 1.26.12
 
 require (
 	github.com/chromedp/cdproto v0.0.0-20250724212937-08a3db8b4327
